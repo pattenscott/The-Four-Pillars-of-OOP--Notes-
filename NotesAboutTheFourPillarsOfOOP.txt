@@ -1,0 +1,16 @@
+I've been writing OOP for >15 years but I can never remember the 4 pillars of OOP,
+It just comes naturally after you do it for a while.  But if someone asks, here it is:
+
+The Four Pillars of OOP
+-----------------------
+Abstraction
+	To hide functionality of a method inside a private scope.  Obj.Verb() looks easy from the outside, and has all the code inside.
+	So, when you call the obj.function() you dont need to know how it works.
+Encapsulation
+	All the code to handle tasks is kept inside the object.  Dont call code from outside the object to then affect the variables inside the object.
+	Just hide the variables and functions inside your object.
+Inheritance
+	Code that extends the parent object.  [human]-[employee]-[HR]
+Polymorphis
+	Each class can implement an action differently.  Same function name, different code.
+
